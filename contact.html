@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Hub Portal - Contact &amp; Feedback</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <div class="header">
+      <a href="index.html"><img src="logo.jpg" alt="Student Hub Portal Logo" class="logo"></a>
+      <strong>Student Hub Portal</strong>
+    </div>
+    <div class="headerlinks">
+      <button onclick="toggleTheme()">🌓 Theme</button>
+      <button><a href="login.html">Login</a></button>
+      <button><a href="register.html">Register</a></button>
+    </div>
+  </header>
+
+  <div class="navlinks">
+    <button class="hamburger" onclick="toggleMenu()">☰ Menu</button>
+    <nav id="nav-menu" align="center">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="events.html">Events</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+
+  <main style="max-width: 900px; margin: 0 auto; padding: 20px;">
+
+    <!-- Contact Info Card -->
+    <div class="table1" style="padding: 25px;">
+      <h2 style="font-size: 28px; margin-top: 0; color: #EC9F05;">Contact Information</h2>
+      <hr style="border-color: #6B4EFD; margin: 15px 0;">
+      <p style="font-size: 18px;"><strong>Email :</strong> support@studenthub.com</p>
+      <p style="font-size: 18px;"><strong>Phone :</strong> +1 234 567 8900</p>
+      <p style="font-size: 18px;"><strong>Address :</strong> Campus Center, Student Block
+        4</p>
+    </div>
+
+    <br>
+
+    <!-- Feedback Form Card -->
+    <div class="table1" id="feedback" style="padding: 25px;">
+      <h2 style="font-size: 28px; margin-top: 0; color: #EC9F05;">Feedback</h2>
+      <form action="#">
+        <p>
+          <label for="fb-name"><strong>Name</strong></label><br>
+          <input type="text" id="fb-name" required style="width: 100%; margin-top: 6px;">
+        </p>
+        <p>
+          <label for="fb-email"><strong>Email</strong></label><br>
+          <input type="email" id="fb-email" required style="width: 100%; margin-top: 6px;">
+        </p>
+        <p>
+          <label for="fb-message"><strong>Message</strong></label><br>
+          <textarea id="fb-message" rows="4" required style="width: 100%; margin-top: 
+6px;"></textarea>
+        </p>
+        <p align="center" style="margin-top: 20px;">
+          <button type="submit" style="padding: 10px 30px; font-size: 18px;">Send</button>
+        </p>
+      </form>
+    </div>
+  </main>
+  <br>
+  <div class="footer">
+    <footer align="center">
+      <p>Footer : <a href="about.html">About</a> | <a href="contact.html">Contact</a> |
+        Copyright &copy; StudentHub Portal</p>
+    </footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+
+</html>

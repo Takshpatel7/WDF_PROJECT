@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Hub Portal - Student Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <div class="header">
+      <a href="index.html"><img src="logo.jpg" alt="Student Hub Portal Logo" class="logo"></a>
+      <strong>Student Hub Portal</strong>
+    </div>
+    <div class="headerlinks">
+      <button onclick="toggleTheme()">🌓 Theme</button>
+      <button><a href="login.html">Login</a></button>
+      <button><a href="register.html">Register</a></button>
+    </div>
+  </header>
+
+  <div class="navlinks">
+    <button class="hamburger" onclick="toggleMenu()">☰ Menu</button>
+    <nav id="nav-menu" align="center">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="events.html">Events</a>
+      <a href="faq.html">FAQ</a>
+      <a href="login.html">Login</a>
+    </nav>
+  </div>
+
+  <main>
+    <!-- Perfect Student Registration Box -->
+    <div class="auth-card register-card">
+      <h2>STUDENT REGISTRATION</h2>
+
+      <form id="registrationForm" onsubmit="return validateRegistration(event)">
+        <div class="form-grid">
+          <!-- 1. Full Name -->
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" placeholder="e.g. John Doe">
+            <small class="error-text" id="nameError"></small>
+          </div>
+
+          <!-- 2. Email -->
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="student@college.edu">
+            <small class="error-text" id="emailError"></small>
+          </div>
+
+          <!-- 3. Mobile Number -->
+          <div class="form-group">
+            <label for="mobile">Mobile Number</label>
+            <input type="tel" id="mobile" placeholder="10-digit mobile number">
+            <small class="error-text" id="mobileError"></small>
+          </div>
+
+          <!-- 4. Course -->
+          <div class="form-group">
+            <label for="course">Course</label>
+            <select id="course">
+              <option value="">-- Select Course --</option>
+              <option value="B.Tech Computer Science">B.Tech Computer Science</option>
+              <option value="B.Tech Information Technology">B.Tech Information Technology</option>
+              <option value="BCA">BCA</option>
+              <option value="MCA">MCA</option>
+              <option value="B.Sc IT">B.Sc IT</option>
+            </select>
+            <small class="error-text" id="courseError"></small>
+          </div>
+
+          <!-- 5. Year -->
+          <div class="form-group">
+            <label for="year">Year of Study</label>
+            <input type="number" id="year" min="1" max="4" placeholder="Enter Year (1 - 4)">
+            <small class="error-text" id="yearError"></small>
+          </div>
+
+          <!-- 6. Gender -->
+          <div class="form-group">
+            <label>Gender</label>
+            <div class="radio-group">
+              <label for="male">
+                <input type="radio" name="gender" id="male" value="male"> Male
+              </label>
+              <label for="female">
+                <input type="radio" name="gender" id="female" value="female"> Female
+              </label>
+              <label for="other">
+                <input type="radio" name="gender" id="other" value="other"> Other
+              </label>
+            </div>
+            <small class="error-text" id="genderError"></small>
+          </div>
+
+          <!-- 7. Password -->
+          <div class="form-group">
+            <label for="password">Password</label>
+            <input type="password" id="password" placeholder="Minimum 6 chars (letters & numbers)">
+            <small class="error-text" id="passwordError"></small>
+          </div>
+
+          <!-- 8. Confirm Password -->
+          <div class="form-group">
+            <label for="confirmPassword">Confirm Password</label>
+            <input type="password" id="confirmPassword" placeholder="Re-type password">
+            <small class="error-text" id="confirmPasswordError"></small>
+          </div>
+        </div>
+
+        <!-- 9. Terms Acceptance -->
+        <div class="form-options center-terms">
+          <label for="terms">
+            <input type="checkbox" id="terms"> I accept the Terms &amp; Conditions
+          </label>
+          <small class="error-text" id="termsError"></small>
+        </div>
+
+        <button type="submit" class="auth-btn">Register</button>
+
+        <p class="auth-footer-text">
+          Already registered? <a href="login.html">Login here</a>
+        </p>
+      </form>
+    </div>
+  </main>
+
+  <div class="footer">
+    <footer align="center">
+      <p>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        Copyright &copy; Student Hub Portal
+      </p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

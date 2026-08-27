@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Student Hub Portal - Dashboard</title>
+</head>
+
+<body>
+
+  <header>
+    <div class="header">
+      <a href="index.html"><img src="logo.jpg" alt="Student Hub Portal Logo" class="logo"></a>
+      <strong>Student Dashboard</strong>
+    </div>
+
+    <div class="headerlinks">
+      <button onclick="toggleTheme()">🌓 Theme</button>
+      <button><a href="login.html">Logout</a></button>
+    </div>
+  </header>
+
+  <div class="navlinks">
+    <button class="hamburger" onclick="toggleMenu()">☰ Menu</button>
+    <nav id="nav-menu" align="center">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="events.html">Events</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+
+  <main style="max-width: 1000px; margin: 0 auto;">
+    <div style="display: flex; gap: 20px;">
+      <!-- Sidebar Navigation -->
+      <div class="table1" style="flex: 1; max-width: 250px;">
+        <div class="tablebutton">
+          <p><a href="index.html"><button>Home</button></a></p>
+          <p><a href="profile.html"><button>Profile</button></a></p>
+          <p><a href="events.html"><button>Events</button></a></p>
+          <p><a href="login.html"><button>Logout</button></a></p>
+        </div>
+      </div>
+
+      <!-- Main Dashboard Content -->
+      <div style="flex: 3;">
+        <h2 style="font-size: 28px; margin-bottom: 15px;">Welcome, Student</h2>
+
+        <!-- Stat Cards -->
+        <div style="display: flex; gap: 15px; margin-bottom: 15px;">
+          <div class="table1" style="flex: 1; text-align: center;">
+            <p style="font-size: 20px; color: #EC9F05;">Total Events</p>
+            <h1 style="font-size: 36px;">20</h1>
+          </div>
+          <div class="table1" style="flex: 1; text-align: center;">
+            <p style="font-size: 20px; color: #EC9F05;">Registered</p>
+            <h1 style="font-size: 36px;">5</h1>
+          </div>
+        </div>
+
+        <!-- Activity Cards -->
+        <div style="display: flex; gap: 15px;">
+          <div class="table1" style="flex: 1; text-align: center;">
+            <h3 style="color: #EC9F05; margin-bottom: 8px;">Upcoming Event</h3>
+            <p><strong>AI &amp; Robotics Workshop</strong></p>
+            <p style="font-size: 14px; margin-top: 5px;">Nov 10, 2026</p>
+          </div>
+          <div class="table1" style="flex: 1; text-align: center;">
+            <h3 style="color: #EC9F05; margin-bottom: 8px;">Latest Notice</h3>
+            <p><strong>Semester Examination</strong></p>
+            <p style="font-size: 14px; margin-top: 5px;">Schedule published</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div class="footer">
+    <footer align="center">
+      <p>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        Copyright &copy; Student Hub Portal
+      </p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

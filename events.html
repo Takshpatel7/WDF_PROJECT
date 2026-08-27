@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Hub Portal - Events</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <div class="header">
+      <a href="index.html"><img src="logo.jpg" alt="Student Hub Portal Logo" class="logo"></a>
+      <strong>Student Hub Portal</strong>
+    </div>
+    <div class="headerlinks">
+      <button onclick="toggleTheme()">🌓 Theme</button>
+      <button><a href="login.html">Logout</a></button>
+    </div>
+  </header>
+
+  <div class="navlinks">
+    <button class="hamburger" onclick="toggleMenu()">☰ Menu</button>
+    <nav id="nav-menu" align="center">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="events.html">Events</a>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="faq.html">FAQ</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+
+  <main style="max-width: 900px; margin: 20px auto; padding: 10px;">
+    <h1 style="font-size: 32px; text-align: center; margin-bottom: 20px;">College Events</h1>
+
+    <!-- Search Bar -->
+    <div class="table1" style="padding: 15px; text-align: center;">
+      <label for="search" style="font-size: 16px; margin-right: 10px;"><strong>Search Events:</strong></label>
+      <input type="text" id="search" placeholder="Search events by name or category..." style="max-width: 350px; margin: 8px auto; display: inline-block;">
+      <button style="margin-left: 5px;">Search</button>
+    </div>
+
+    <br>
+
+    <!-- Events List Container -->
+    <div class="table1">
+      <table width="100%" cellpadding="15" style="border-collapse: collapse;">
+
+        <!-- Event 1 -->
+        <tr>
+          <td width="20%" align="center">
+            <div style="width: 100px; height: 80px; background-color: #0B162C; border: 2px solid #6B4EFD; border-radius: 12px; display: flex; align-items: center; justify-content: center; color: #EC9F05; font-weight: bold;">
+              SPORTS
+            </div>
+          </td>
+          <td width="60%">
+            <h3 style="font-size: 22px; color: #EC9F05; margin-bottom: 6px;">SPOURAL – 2026</h3>
+            <p><strong>Date:</strong> October 25, 2026</p>
+            <p><strong>Venue:</strong> College Main Ground</p>
+            <p><strong>Category:</strong> Annual Sports Festival</p>
+          </td>
+          <td width="20%" align="center">
+            <button onclick="openModal('eventModal1')">Register</button>
+          </td>
+        </tr>
+
+        <tr>
+          <td colspan="3">
+            <hr style="border-color: #6B4EFD; margin: 10px 0;">
+          </td>
+        </tr>
+
+        <!-- Event 2 -->
+        <tr>
+          <td width="20%" align="center">
+            <div style="width: 100px; height: 80px; background-color: #0B162C; border: 2px solid #6B4EFD; border-radius: 12px; display: flex; align-items: center; justify-content: center; color: #EC9F05; font-weight: bold;">
+              TECH
+            </div>
+          </td>
+          <td width="60%">
+            <h3 style="font-size: 22px; color: #EC9F05; margin-bottom: 6px;">Cyber Security Workshop</h3>
+            <p><strong>Date:</strong> November 10, 2026</p>
+            <p><strong>Venue:</strong> Auditorium B</p>
+            <p><strong>Category:</strong> Hands-on Technical Workshop</p>
+          </td>
+          <td width="20%" align="center">
+            <button onclick="openModal('eventModal2')">Register</button>
+          </td>
+        </tr>
+
+      </table>
+    </div>
+  </main>
+
+  <!-- Event 1 Modal -->
+  <div id="eventModal1" class="modal">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeModal('eventModal1')">&times;</button>
+      <h2 style="color: #EC9F05; margin-bottom: 10px;">Register for SPOURAL–2026</h2>
+      <p style="margin-bottom: 15px;">Are you ready to participate in the Annual Sports Festival? Click confirm to book your slot.</p>
+      <button onclick="alert('Successfully registered for SPOURAL-2026!'); closeModal('eventModal1')">Confirm Registration</button>
+    </div>
+  </div>
+
+  <!-- Event 2 Modal -->
+  <div id="eventModal2" class="modal">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeModal('eventModal2')">&times;</button>
+      <h2 style="color: #EC9F05; margin-bottom: 10px;">Register for Cyber Security</h2>
+      <p style="margin-bottom: 15px;">Join the hands-on ethical hacking & security workshop. Limited seats available.</p>
+      <button onclick="alert('Successfully registered for Cyber Security Workshop!'); closeModal('eventModal2')">Confirm Registration</button>
+    </div>
+  </div>
+
+  <div class="footer">
+    <footer align="center">
+      <p>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        Copyright &copy; Student Hub Portal
+      </p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
